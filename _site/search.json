@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "李春雪的个人主页",
+    "section": "",
+    "text": "This is a Quarto website."
+  },
+  {
+    "objectID": "index.html#关于我",
+    "href": "index.html#关于我",
+    "title": "李春雪的个人主页",
+    "section": "关于我",
+    "text": "关于我\n\n学号：2025303120171\n专业：农业工程与信息技术\n兴趣：农业遥感、土壤\n联系方式：1546973587qq.com"
+  },
+  {
+    "objectID": "index.html#技能",
+    "href": "index.html#技能",
+    "title": "李春雪的个人主页",
+    "section": "技能",
+    "text": "技能\n\nPython\nQuarto\nC语言 To learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "关于我",
+    "section": "",
+    "text": "我是资源与环境学院，农业工程与信息技术专业的在读学生，熟悉文学化编程工具Quarto，能够实现代码与文档的一体化编写，擅长使用Python进行数据分析和可视化。\n\n\n\nGitHub：https://github.com/lcx920\n邮箱：1546973587@qq.com About this site"
+  },
+  {
+    "objectID": "about.html#联系方式",
+    "href": "about.html#联系方式",
+    "title": "关于我",
+    "section": "",
+    "text": "GitHub：https://github.com/lcx920\n邮箱：1546973587@qq.com About this site"
+  }
+]
