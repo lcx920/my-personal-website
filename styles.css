@@ -1,1 +1,30 @@
 /* css styles */
+body {
+  font-family: "Microsoft Yahei", "PingFang SC", sans-serif;
+  background-color: #f0f8ff; /* 淡蓝色背景，很温柔 */
+  color: #2c3e50;
+  line-height: 1.8;
+}
+
+/* 标题样式 */
+h1 {
+  color: #2980b9;
+  text-align: center;
+  margin-top: 2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+/* 段落样式 */
+p {
+  font-size: 1.1rem;
+  margin-bottom: 1.2rem;
+}
+
+/* 列表样式 */
+ul {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
